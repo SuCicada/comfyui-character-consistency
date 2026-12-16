@@ -98,9 +98,10 @@ hair color change, inconsistent character, different character,
 missing x hair ornament
 ```
 
-<!-- SCREENSHOT PLACEHOLDER: workflow screenshot showing Character Profile ->
-     Character Prompt Composer -> CLIP Text Encode. Replace with
-     ![workflow](docs/workflow.png) once captured. -->
+![Workflow diagram](assets/workflow.png)
+
+*Workflow diagram: Character Profile feeds the Prompt Composer; the composed
+positive/negative prompts go to your CLIP Text Encode nodes.*
 
 ## Variations example
 
