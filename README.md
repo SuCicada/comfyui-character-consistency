@@ -6,9 +6,11 @@ features — then compose prompts that keep those traits stable across
 generations, instead of watching the model quietly turn your brown-haired
 side-braid character into a blonde with loose hair by the third image.
 
-<!-- DEMO IMAGE PLACEHOLDER: hero before/after grid — same character across
-     4 scenes with trait locking on. Replace this comment with
-     ![demo](docs/demo-grid.png) once images are ready. -->
+![Same character across three scenes with trait locking](assets/demo.webp)
+
+*One profile — brown hair, side braid, X hair ornament, blue eyes, cream
+turtleneck — composed into three scenes. Demo images are AI-generated
+illustrations of what trait-locked prompts aim for.*
 
 ## Why
 
