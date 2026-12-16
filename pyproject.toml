@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-character-consistency"
+version = "0.1.0"
+description = "Trait-locked character prompt nodes for ComfyUI: define a character once, keep hair/eyes/outfit/accessories stable across generations."
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/SuCicada/comfyui-character-consistency"
+
+[tool.comfy]
+# PublisherId must match the publisher created at registry.comfy.org.
+PublisherId = "SuCicada"
+DisplayName = "Character Consistency Prompts"
