@@ -11,5 +11,5 @@ Repository = "https://github.com/SuCicada/comfyui-character-consistency"
 
 [tool.comfy]
 # PublisherId must match the publisher created at registry.comfy.org.
-PublisherId = "SuCicada"
+PublisherId = "sucicada"
 DisplayName = "Character Consistency Prompts"
