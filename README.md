@@ -6,11 +6,13 @@ features — then compose prompts that keep those traits stable across
 generations, instead of watching the model quietly turn your brown-haired
 side-braid character into a blonde with loose hair by the third image.
 
-![Same character across three scenes with trait locking](assets/demo.webp)
+![Without trait locking the character drifts every scene; with trait locking she stays the same](assets/comparison.gif)
 
-*One profile — brown hair, side braid, X hair ornament, blue eyes, cream
-turtleneck — composed into three scenes. Demo images are AI-generated
-illustrations of what trait-locked prompts aim for.*
+*Same three scenes, two ways. Left: no locking — hair color, hairstyle,
+eye color and the X ornament mutate from scene to scene. Right: one
+profile — brown hair, side braid, X hair ornament, blue eyes, cream
+turtleneck — trait-locked into every prompt. Demo images are
+AI-generated illustrations of what trait-locked prompts aim for.*
 
 ## Why
 
