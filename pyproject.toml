@@ -1,8 +1,10 @@
 [project]
 name = "comfyui-character-consistency"
 version = "0.1.0"
-description = "Trait-locked character prompt nodes for ComfyUI: define a character once, keep hair/eyes/outfit/accessories stable across generations."
+description = "ComfyUI character consistency nodes: lock anime character traits (hair, eyes, outfit, accessories) across generations with weighted identity tags and anti-drift negatives."
 license = { file = "LICENSE" }
+authors = [{ name = "SuCicada" }]
+keywords = ["comfyui", "character-consistency", "anime", "prompt-engineering", "danbooru"]
 requires-python = ">=3.10"
 dependencies = []
 
@@ -13,3 +15,5 @@ Repository = "https://github.com/SuCicada/comfyui-character-consistency"
 # PublisherId must match the publisher created at registry.comfy.org.
 PublisherId = "sucicada"
 DisplayName = "Character Consistency Prompts"
+Icon = "https://raw.githubusercontent.com/SuCicada/comfyui-character-consistency/master/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/SuCicada/comfyui-character-consistency/master/assets/banner.png"
