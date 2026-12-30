@@ -1,6 +1,6 @@
 [project]
 name = "comfyui-character-consistency"
-version = "0.1.0"
+version = "0.1.1"
 description = "ComfyUI character consistency nodes: lock anime character traits (hair, eyes, outfit, accessories) across generations with weighted identity tags and anti-drift negatives."
 license = { file = "LICENSE" }
 authors = [{ name = "SuCicada" }]
