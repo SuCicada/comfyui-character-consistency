@@ -128,6 +128,34 @@ generate a consistent character set.
 - Accessories and features are your strongest identity anchors — a hair
   ornament or a mole does more for recognizability than hair color alone.
 
+### Custom hair and eye colors
+
+The profile strips whitespace and lowercases colors, but does not validate
+or map them to aliases. Mutation guards in both modes exclude an exact match
+from these fixed lists:
+
+- Hair: `black`, `brown`, `blonde`, `red`, `pink`, `blue`, `green`,
+  `purple`, `silver`, `white`, `orange`, `grey`.
+- Eyes: `brown`, `blue`, `green`, `red`, `purple`, `yellow`, `pink`,
+  `grey`, `black`, `orange`.
+
+A listed color therefore guards against the other listed colors, not itself.
+An unlisted color such as `auburn` is still emitted as a positive trait,
+but every listed hair color becomes a negative guard. A multi-word color
+like `light brown` can conflict with its base color: in Danbooru mode
+(default lock strength 1.2), the positive includes `(light brown hair:1.20)`
+while the negative includes `brown hair`. The same issue applies to eye
+colors, e.g. `light blue` and `blue eyes`.
+
+Use the nearest listed color for the profile and put the nuance in `features`
+(for example, `hair_color="brown"`, `features="light brown hair"`). The
+positive now includes `(brown hair:1.20), (light brown hair:1.20)` and
+`brown hair` is no longer a negative guard. If you keep the custom color,
+review the composed negative prompt and edit it before encoding if necessary.
+`extra_negative` only adds tags; it cannot remove an automatically generated
+guard. These are prompt-text behaviors, not a guarantee of generated identity
+or color.
+
 ## 中文说明
 
 ComfyUI 角色一致性提示词节点。把角色特征（发色、发型、瞳色、服装、配饰、
